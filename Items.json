@@ -1,0 +1,34 @@
+{
+  "StoreInventory": [
+    {
+      "id": 1,
+      "imageKey": "fruit-banana",
+      "src": "Banana sprite.png",
+      "name": "Banana",
+      "price": 0.3,
+      "emotional value": "3",
+      "quantity": 1,
+      "Description": "A perfectly ripe banana,shipped in from a distant tropical farm.It rode in a crate on a cargo ship,then a rattling delivery truck,before finally landing on this tiny shelf.Somehow, it still looks happy to be here."
+    },
+    {
+      "id": 2,
+      "imageKey": "fruit-apple",
+      "src": "Apple Sprite.png",
+      "name": "Apple",
+      "price": 0.5,
+      "emotional value": "2",
+      "quantity": 1,
+      "Description": "A shiny red apple, plucked from a local orchard. It traveled a short distance, carried by a friendly farmer who handpicked it with care. The apple seems content, as if it knows it's about to bring joy to someone's day."
+    },
+    {
+      "id": 3,
+      "imageKey": "fruit-orange",
+      "src": "Orange Sprite.png",
+      "name": "Orange",
+      "price": 0.6,
+      "emotional value": "1",
+      "quantity": 1,
+      "Description": "A bright orange, bursting with citrusy goodness. It was harvested from a sunny grove, where it basked in the warm rays of the sun. The orange seems to radiate happiness, as if it's eager to share its zesty flavor with anyone who takes a bite."
+    }
+  ]
+}

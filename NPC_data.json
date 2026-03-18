@@ -1,0 +1,65 @@
+{
+  "cashier": {
+    "name": "Cashier",
+    "x": 20,
+    "y": 95,
+    "w": 10,
+    "h": 14,
+    "hair": [200, 150, 100],
+    "skin": [255, 220, 180],
+    "shirt": [200, 60, 60],
+    "pants": [60, 60, 70],
+    "shoes": [50, 50, 50],
+    "eyes": [30, 30, 30],
+    "lines": [
+      "Hi! Need help?",
+      "We've got snacks and drinks in the aisles.",
+      "Just bring what you want to the counter!",
+      "Have a nice day!"
+    ]
+  },
+  "outsideVendors": [
+    {
+      "name": "MIRA",
+      "hair": [60, 40, 30],
+      "skin": [205, 150, 120],
+      "shirt": [220, 140, 180],
+      "pants": [60, 60, 70],
+      "shoes": [40, 40, 40],
+      "eyes": [30, 30, 30],
+      "lines": [
+        "Fresh Apples today!",
+        "Everything picked this morning.",
+        "Take a look if you're hungry."
+      ]
+    },
+    {
+      "name": "SAM",
+      "hair": [30, 30, 30],
+      "skin": [150, 100, 80],
+      "shirt": [100, 180, 100],
+      "pants": [50, 50, 60],
+      "shoes": [50, 40, 30],
+      "eyes": [30, 30, 30],
+      "lines": [
+        "Apples and Bananas here!",
+        "Good prices for regulars.",
+        "Say hi if you like a sample."
+      ]
+    },
+    {
+      "name": "LEO",
+      "hair": [90, 60, 40],
+      "skin": [255, 220, 185],
+      "shirt": [240, 200, 120],
+      "pants": [70, 60, 50],
+      "shoes": [50, 50, 50],
+      "eyes": [30, 30, 30],
+      "lines": [
+        "Citrus special today!",
+        "These oranges are sweet.",
+        "Perfect for breakfast."
+      ]
+    }
+  ]
+}
